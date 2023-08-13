@@ -1,4 +1,4 @@
-##How the game states work  
+## How the game states work  
 The game is built upon different states of the game, eg. main menu state, battle state etc.  
 The game1.cs, the first loaded script of the game, creates the Game State Manager and then loads the party creation state to the manager, this is the first state the the player will see at this point of the game.  
   
